@@ -16,7 +16,8 @@
     <header class="site-header">
         <div class="container">
             <a class="logo" href="/">
-                <img src="../images/logotipo.jpg" alt="Sabores de Brasil" width="80" height="80">
+                <img src="../images/logotipo.jpg" srcset="../images/logotipo.jpg?width=80 1x,
+          ../images/logotipo.jpg?width=160 2x" alt="Sabores de Brasil" width="80" height="80">
             </a>
 
             <nav aria-label="Navegación principal">
@@ -43,7 +44,14 @@
                     y aceite de dendé.
                 </p>
 
-                <img src="../images/moqueca.jpg" alt="Moqueca bahiana de pescado servida en una olla" loading="eager">
+                <picture>
+                    <source media="(max-width: 600px)"
+                    srcset="../images/moqueca-mobile.jpg?as=webp&width=600" type="image/webp">
+                    <source srcset="../images/moqueca.jpg?as=webp&width=1360" type="image/webp">
+                    <img src="../images/moqueca.jpg?width=680"
+                        alt="Moqueca bahiana de pescado servida en una olla" loading="eager">
+                </picture>
+                
             </header>
 
             <section class="historia">
@@ -67,7 +75,7 @@
 
                 <p>
                     Tradicionalmente, la moqueca bahiana se prepara en una olla de barro, que conserva el calor y
-                    permite que los ingredientes terminen de cocinarse lentamente. Suele acompañarse de arroz y pirão,
+                    permite que los ingredientes terminen de cocinarse lentamente. Suele acompañarse de arroz y <span lang="pt-BR">pirão</span>,
                     elaborado con el caldo del guiso y harina de mandioca. Más que una receta, la moqueca representa la
                     memoria, la diversidad cultural y el patrimonio gastronómico de Bahía.
                 </p>
@@ -91,7 +99,7 @@
                     <li>1 pimiento verde</li>
                     <li>1 pimiento rojo</li>
                     <li>1 lima</li>
-                    <li>1 chile rojo fresco (pimenta dedo-de-moça)</li>
+                    <li>1 chile rojo fresco (<span lang="pt-BR">pimenta dedo-de-moça</span>)</li>
                     <li>2 huevos cocidos</li>
                     <li>Sal y pimienta negra al gusto</li>
                 </ul>
@@ -161,14 +169,32 @@
                 <h2>La moqueca en imágenes</h2>
 
                 <div class="galeria-grid">
-                    <img src="../images/ingredientes-moqueca.jpg" alt="Ingredientes para preparar moqueca bahiana"
-                        loading="lazy">
+                    <picture>
+                        <source srcset="../images/ingredientes-moqueca.jpg?as=webp&width=300 300w,
+                            ../images/ingredientes-moqueca.jpg?as=webp&width=360 360w,
+                            ../images/ingredientes-moqueca.jpg?as=webp&width=720 720w" type="image/webp"
+                            sizes="(max-width: 480px) min(90vw, 360px),(max-width: 768px) calc(45vw - 7.5px),(max-width: 1000px) calc(30vw - 10px), 290px">
+                        <img src="../images/ingredientes-moqueca.jpg?as=webp&width=720"
+                            alt="Ingredientes para preparar moqueca bahiana" loading="lazy">
+                    </picture>
 
-                    <img src="../images/preparacion-moqueca.jpg"
-                        alt="Manos cortando pimientos rojos y hiervas verdes para la moqueca" loading="lazy">
+                    <picture>
+                        <source srcset="../images/preparacion-moqueca.jpg?as=webp&width=300 300w,
+                            ../images/preparacion-moqueca.jpg?as=webp&width=360 360w,
+                            ../images/preparacion-moqueca.jpg?as=webp&width=720 720w" type="image/webp"
+                            sizes="(max-width: 480px) min(90vw, 360px),(max-width: 768px) calc(45vw - 7.5px),(max-width: 1000px) calc(30vw - 10px), 290px">
+                        <img src="../images/preparacion-moqueca.jpg?as=webp&width=720"
+                            alt="Manos cortando pimientos rojos y hiervas verdes para la moqueca" loading="lazy">
+                    </picture>
 
-                    <img src="../images/plato-moqueca.jpg"
-                        alt="Moqueca bahiana servida con acompañamientos de arroz y alubia carita" loading="lazy">
+                    <picture>
+                        <source srcset="../images/plato-moqueca.jpg?as=webp&width=300 300w,
+                            ../images/plato-moqueca.jpg?as=webp&width=360 360w,
+                            ../images/plato-moqueca.jpg?as=webp&width=720 720w" type="image/webp"
+                            sizes="(max-width: 480px) min(90vw, 360px),(max-width: 768px) calc(45vw - 7.5px),(max-width: 1000px) calc(30vw - 10px), 290px">
+                        <img src="../images/plato-moqueca.jpg?as=webp&width=720"
+                            alt="Moqueca bahiana servida con acompañamientos de arroz y alubia carita" loading="lazy">
+                    </picture>
                 </div>
             </section>
 

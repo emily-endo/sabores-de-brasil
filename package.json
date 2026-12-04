@@ -2,6 +2,7 @@
   "name": "sabores-de-brasil",
   "version": "1.0.0",
   "description": "",
+  "browserslist": "since 2016",
   "scripts": {
     "start": "parcel serve src/index.html src/categoria/index.html src/det1/index.html src/det2/index.html src/det3/index.html src/links/index.html --dist-dir dist",
     "build": "parcel build src/index.html src/categoria/index.html src/det1/index.html src/det2/index.html src/det3/index.html src/links/index.html --dist-dir dist"
@@ -11,7 +12,8 @@
   "license": "ISC",
   "devDependencies": {
     "@parcel/transformer-sass": "^2.16.4",
-    "parcel": "^2.16.4"
+    "parcel": "^2.16.4",
+    "sharp": "^0.33.5"
   },
   "dependencies": {
     "aos": "^2.3.4"

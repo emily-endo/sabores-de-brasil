@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sabores de Brasil</title>
+  <title>Inicio | Sabores de Brasil</title>
   <link rel="stylesheet" href="./scss/style.scss">
 </head>
 
@@ -15,7 +15,8 @@
   <header class="site-header">
     <div class="container">
       <a class="logo" href="/">
-        <img src="./images/logotipo.jpg" alt="Sabores de Brasil" width="80" height="80">
+        <img src="./images/logotipo.jpg" srcset="./images/logotipo.jpg?width=80 1x,
+          ./images/logotipo.jpg?width=160 2x" alt="Sabores de Brasil" width="80" height="80">
       </a>
 
       <nav aria-label="Navegación principal">
@@ -29,8 +30,45 @@
     </div>
   </header>
 
-  <main id="contenido" class="inicio">
+  <main id="contenido" class="inicio" tabindex="-1">
+    <svg width="0" height="0" aria-hidden="true" focusable="false">
+      <defs>
+        <clipPath id="recorte-organico" clipPathUnits="objectBoundingBox">
+
+          <path fill="#FF0066"
+            d="M44.8,-60.2C54.7,-54.5,57,-36.9,59.6,-21.2C62.1,-5.5,64.9,8.2,64.1,24C63.3,39.7,59,57.4,47.7,61.2C36.4,65,18.2,54.9,-0.4,55.5C-19.1,56.1,-38.2,67.5,-51.8,64.4C-65.3,61.4,-73.3,43.9,-79.4,25.7C-85.4,7.5,-89.4,-11.4,-83.2,-26C-77,-40.5,-60.6,-50.7,-45.1,-54.6C-29.5,-58.6,-14.8,-56.2,1.4,-58C17.5,-59.9,34.9,-66,44.8,-60.2Z"
+            transform="translate(0.57 0.50) scale(0.0065 0.0076)" />
+        </clipPath>
+      </defs>
+    </svg>
+
     <section class="hero">
+
+      <svg class="pot-illustration" viewBox="0 0 485 164" width="485" height="164"
+        aria-hidden="true" focusable="false">
+
+        <!-- 1. Cuerpo de la olla -->
+        <rect x="194" y="90.5" width="114" height="57" rx="15" fill="#285521" />
+        <rect x="205" y="103" width="4.5" height="25" rx="2.25" fill="#FBD628" />
+
+        <!-- 2. Tapa y pomo -->
+        <g fill="#285521">
+          <rect x="186.5" y="80" width="129" height="9.5" rx="4.75" />
+          <rect x="239" y="71" width="24" height="10" rx="5" />
+        </g>
+
+        <!-- 3. Manijas laterales -->
+        <path d="M194 97 H175 V111 H194 M308 97 H327 V111 H308" fill="none" stroke="#285521" stroke-width="6.5"
+          stroke-linejoin="round" />
+
+        <!-- 4. Líneas de vapor -->
+        <g fill="none" stroke="#C64D0B" stroke-width="4" stroke-linecap="round">
+          <path class="pot-steam" d="M222 62 C200 44 245 34 222 20" />
+          <path class="pot-steam" d="M251 62 C229 44 274 34 251 20" />
+          <path class="pot-steam" d="M280 62 C258 44 303 34 280 20" />
+        </g>
+      </svg>
+
       <h1>Descubre la riqueza de la gastronomía brasileña.</h1>
 
       <p class="introduccion">
@@ -55,9 +93,14 @@
       <div class="recetas-grid">
 
         <article class="receta-card">
-          <img src="./images/feijoada.jpg"
-            alt="Feijoada brasileña acompañada de arroz, col salteada y rodajas de naranja" width="1200" height="800"
-            loading="lazy">
+          <picture>
+            <source srcset="./images/feijoada.jpg?as=webp&width=480 480w,
+              ./images/feijoada.jpg?as=webp&width=680 680w,
+              ./images/feijoada.jpg?as=webp&width=1360 1360w" type="image/webp" sizes="(max-width: 755px) 90vw, 680px">
+            <img src="./images/feijoada.jpg?width=680"
+              alt="Feijoada brasileña acompañada de arroz, col salteada y rodajas de naranja" width="1200" height="800"
+              loading="lazy">
+          </picture>
           <h3>Feijoada brasileña</h3>
           <p>
             Una receta tradicional con frijoles negros
@@ -67,8 +110,13 @@
         </article>
 
         <article class="receta-card">
-          <img src="./images/moqueca.jpg" alt="Moqueca bahiana servida en una olla" width="1200" height="800"
-            loading="lazy">
+          <picture>
+            <source srcset="./images/moqueca.jpg?as=webp&width=480 480w,
+              ./images/moqueca.jpg?as=webp&width=680 680w,
+              ./images/moqueca.jpg?as=webp&width=1360 1360w" type="image/webp" sizes="(max-width: 755px) 90vw, 680px">
+            <img src="./images/moqueca.jpg?width=680" alt="Moqueca bahiana servida en una olla" width="1200"
+              height="800" loading="lazy">
+          </picture>
           <h3>Moqueca bahiana</h3>
           <p>
             Un delicioso guiso de pescado
@@ -78,12 +126,19 @@
         </article>
 
         <article class="receta-card">
-          <img src="./images/pao-de-queijo.jpg" alt="Panes de queso en una cestita" width="1200" height="800"
-            loading="lazy">
+          <picture>
+            <source srcset="./images/pao-de-queijo.jpg?as=webp&width=480 480w,
+              ./images/pao-de-queijo.jpg?as=webp&width=680 680w,
+              ./images/pao-de-queijo.jpg?as=webp&width=1360 1360w" type="image/webp"
+              sizes="(max-width: 755px) 90vw, 680px">
+            <img src="./images/pao-de-queijo.jpg?width=680" alt="Panes de queso en una cestita" width="1200"
+              height="800" loading="lazy">
+          </picture>
+
           <h3>Pan de queso</h3>
           <p>
             Pequeños panes de queso típicos
-            de Minas Gerais.
+            de <span lang="pt-BR">Minas Gerais</span>.
           </p>
           <a href="./det3/index.html" class="btn">Ver receta de pan de queso</a>
         </article>

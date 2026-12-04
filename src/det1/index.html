@@ -16,7 +16,8 @@
     <header class="site-header">
         <div class="container">
             <a class="logo" href="/">
-                <img src="../images/logotipo.jpg" alt="Sabores de Brasil" width="80" height="80">
+                <img src="../images/logotipo.jpg" srcset="../images/logotipo.jpg?width=80 1x,
+          ../images/logotipo.jpg?width=160 2x" alt="Sabores de Brasil" width="80" height="80">
             </a>
 
             <nav aria-label="Navegación principal">
@@ -42,22 +43,28 @@
                     y su importancia en las reuniones familiares.
                 </p>
 
-                <img src="../images/feijoada.jpg"
-                    alt="Feijoada brasileña acompañada de arroz, col salteada y rodajas de naranja" loading="eager">
+                <picture>
+                    <source media="(max-width: 600px)"
+                    srcset="../images/feijoada-mobile.jpg?as=webp&width=600" type="image/webp">
+                    <source srcset="../images/feijoada.jpg?as=webp&width=1360" type="image/webp">
+                    <img src="../images/feijoada.jpg?width=680"
+                        alt="Feijoada brasileña acompañada de arroz, col salteada y rodajas de naranja" loading="eager">
+                </picture>
+
             </header>
 
             <section class="historia">
                 <h2>Historia y tradición</h2>
 
                 <p>
-                    La feijoada es uno de los platos más representativos de la gastronomía brasileña. Se prepara
+                    La <span lang="pt-BR">feijoada</span> es uno de los platos más representativos de la gastronomía brasileña. Se prepara
                     principalmente con frijoles negros y diferentes tipos de carne de cerdo, y suele acompañarse de
-                    arroz blanco, col salteada, farofa y rodajas de naranja. Con el paso del tiempo, se ha convertido en
+                    arroz blanco, col salteada, <span lang="pt-BR">farofa</span> y rodajas de naranja. Con el paso del tiempo, se ha convertido en
                     un símbolo de la identidad culinaria y de las reuniones familiares en Brasil.
                 </p>
 
                 <p>
-                    Aunque existe la creencia popular de que la feijoada nació entre las personas esclavizadas, que
+                    Aunque existe la creencia popular de que la <span lang="pt-BR">feijoada</span> nació entre las personas esclavizadas, que
                     aprovechaban las partes menos valoradas del cerdo, varios investigadores consideran que esta
                     explicación es una leyenda sin suficientes pruebas históricas. Según el historiador Ivan Alves
                     Filho, el plato es el resultado de una evolución colectiva que combina ingredientes y tradiciones de
@@ -65,7 +72,7 @@
                 </p>
 
                 <p>
-                    La feijoada también presenta influencias de los guisos europeos, especialmente de la cocina
+                    La <span lang="pt-BR">feijoada</span> también presenta influencias de los guisos europeos, especialmente de la cocina
                     portuguesa, donde era habitual cocinar legumbres con distintas carnes. A lo largo de los años, la
                     receta incorporó nuevos ingredientes y variantes, hasta convertirse en uno de los grandes símbolos
                     de la cocina brasileña.
@@ -89,7 +96,7 @@
             </section>
 
             <section class="preparacion">
-                <h2>Cómo preparar la feijoada</h2>
+                <h2>Cómo preparar la <span lang="pt-BR">feijoada</span></h2>
 
                 <ol>
                     <li>
@@ -114,23 +121,42 @@
                         hasta obtener un caldo espeso.
                     </li>
                     <li>
-                        Sirve con arroz blanco, farofa,
+                        Sirve con arroz blanco, <span lang="pt-BR">farofa</span>,
                         col salteada y naranja.
                     </li>
                 </ol>
             </section>
 
             <section class="galeria">
-                <h2>La feijoada en imágenes</h2>
+                <h2>La <span lang="pt-BR">feijoada</span> en imágenes</h2>
 
                 <div class="galeria-grid">
-                    <img src="../images/ingredientes-feijoada.jpg" alt="Ingredientes utilizados para preparar feijoada"
-                        loading="lazy">
+                    <picture>
+                        <source srcset="../images/ingredientes-feijoada.jpg?as=webp&width=300 300w,
+                            ../images/ingredientes-feijoada.jpg?as=webp&width=360 360w,
+                            ../images/ingredientes-feijoada.jpg?as=webp&width=720 720w" type="image/webp"
+                            sizes="(max-width: 480px) min(90vw, 360px),(max-width: 768px) calc(45vw - 7.5px),(max-width: 1000px) calc(30vw - 10px), 290px">
+                        <img src="../images/ingredientes-feijoada.jpg?as=webp&width=720"
+                            alt="Ingredientes utilizados para preparar feijoada" loading="lazy">
+                    </picture>
 
-                    <img src="../images/feijoada-preparacion.jpg" alt="Feijoada cocinándose en una olla" loading="lazy">
+                    <picture>
+                        <source srcset="../images/feijoada-preparacion.jpg?as=webp&width=300 300w,
+                            ../images/feijoada-preparacion.jpg?as=webp&width=360 360w,
+                            ../images/feijoada-preparacion.jpg?as=webp&width=720 720w" type="image/webp"
+                            sizes="(max-width: 480px) min(90vw, 360px),(max-width: 768px) calc(45vw - 7.5px),(max-width: 1000px) calc(30vw - 10px), 290px">
+                        <img src="../images/feijoada-preparacion.jpg?as=webp&width=720"
+                            alt="Feijoada cocinándose en una olla" loading="lazy">
+                    </picture>
 
-                    <img src="../images/plato-feijoada.jpg" alt="Plato de feijoada servido con acompañamientos"
-                        loading="lazy">
+                    <picture>
+                        <source srcset="../images/plato-feijoada.jpg?as=webp&width=300 300w,
+                            ../images/plato-feijoada.jpg?as=webp&width=360 360w,
+                            ../images/plato-feijoada.jpg?as=webp&width=720 720w" type="image/webp"
+                            sizes="(max-width: 480px) min(90vw, 360px),(max-width: 768px) calc(45vw - 7.5px),(max-width: 1000px) calc(30vw - 10px), 290px">
+                        <img src="../images/plato-feijoada.jpg?as=webp&width=720"
+                            alt="Plato de feijoada servido con acompañamientos" loading="lazy">
+                    </picture>
                 </div>
             </section>
 

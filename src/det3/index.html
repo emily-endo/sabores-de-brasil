@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pão de queijo | Sabores de Brasil</title>
+    <title>Pan de queso | Sabores de Brasil</title>
     <link rel="stylesheet" href="../scss/style.scss">
 </head>
 
@@ -16,7 +16,8 @@
     <header class="site-header">
         <div class="container">
             <a class="logo" href="/">
-                <img src="../images/logotipo.jpg" alt="Sabores de Brasil" width="80" height="80">
+                <img src="../images/logotipo.jpg" srcset="../images/logotipo.jpg?width=80 1x,
+          ../images/logotipo.jpg?width=160 2x" alt="Sabores de Brasil" width="80" height="80">
             </a>
 
             <nav aria-label="Navegación principal">
@@ -43,31 +44,37 @@
                     y un interior suave y elástico.
                 </p>
 
-                <img src="../images/pao-de-queijo.jpg" alt="Panecillos brasileños de queso en una cesta"
-                    loading="eager">
+                <picture>
+                    <source media="(max-width: 600px)"
+                    srcset="../images/pao-de-queijo-mobile.jpg?as=webp&width=600" type="image/webp">
+                    <source srcset="../images/pao-de-queijo.jpg?as=webp&width=1360" type="image/webp">
+                    <img src="../images/pao-de-queijo.jpg?width=680"
+                        alt="Panecillos brasileños de queso en una cesta" loading="eager">
+                </picture>
+                
             </header>
 
             <section class="historia">
                 <h2>Historia y tradición</h2>
 
                 <p>
-                    El pan de queso (pão de queijo) es una de las especialidades más tradicionales de la gastronomía
+                    El pan de queso (<span lang="pt-BR">pão de queijo</span>) es una de las especialidades más tradicionales de la gastronomía
                     brasileña,
-                    originaria del estado de Minas Gerais. Su historia se remonta al período colonial, cuando el trigo
+                    originaria del estado de <span lang="pt-BR">Minas Gerais</span>. Su historia se remonta al período colonial, cuando el trigo
                     era escaso y costoso. Como alternativa, se comenzó a utilizar el almidón de yuca (en portugés
-                    "mandioca"), un ingrediente
+                    "<span lang="pt-BR">mandioca</span>"), un ingrediente
                     abundante en la región y presente desde hacía siglos en la alimentación de los pueblos indígenas.
                 </p>
 
                 <p>
-                    La combinación del almidón de yuca con los quesos producidos en Minas Gerais dio lugar a unos
-                    pequeños panecillos crujientes por fuera y suaves por dentro. Inicialmente, el pão de queijo se
+                    La combinación del almidón de yuca con los quesos producidos en <span lang="pt-BR">Minas Gerais</span> dio lugar a unos
+                    pequeños panecillos crujientes por fuera y suaves por dentro. Inicialmente, el pan de queso se
                     preparaba en las cocinas de las haciendas y se consumía de forma casera. Con el tiempo, comenzó a
                     venderse en mercados y ferias, ganando popularidad en otras regiones de Brasil.
                 </p>
 
                 <p>
-                    Actualmente, el pan de queso es un símbolo de la cocina de Minas Gerais y se disfruta en todo
+                    Actualmente, el pan de queso es un símbolo de la cocina de <span lang="pt-BR">Minas Gerais</span> y se disfruta en todo
                     Brasil, especialmente durante el desayuno o la merienda, acompañado de una taza de café. Existen
                     numerosas variantes elaboradas con diferentes tipos de queso y otros ingredientes, y su popularidad
                     ha llegado también a restaurantes y cafeterías de otros países.
@@ -78,8 +85,8 @@
                 <h2>Ingredientes principales</h2>
 
                 <ul>
-                    <li>500 g de almidón de mandioca fermentado (polvilho azedo)</li>
-                    <li>500 g de almidón de mandioca dulce (polvilho doce)</li>
+                    <li>500 g de almidón de mandioca fermentado (<span lang="pt-BR">polvilho azedo</span>)</li>
+                    <li>500 g de almidón de mandioca dulce (<span lang="pt-BR">polvilho doce</span>)</li>
                     <li>150 ml de leche</li>
                     <li>150 ml de agua</li>
                     <li>150 ml de aceite vegetal</li>
@@ -133,17 +140,35 @@
             </section>
 
             <section class="galeria">
-                <h2>El pão de queijo en imágenes</h2>
+                <h2>El <span lang="pt-BR">pão de queijo</span> en imágenes</h2>
 
                 <div class="galeria-grid">
-                    <img src="../images/ingredientes-pan-de-queso.jpg"
-                        alt="Ingredientes para preparar pan de queso: almidón de yuca, huevos y leche" loading="lazy">
+                    <picture>
+                        <source srcset="../images/ingredientes-pan-de-queso.jpg?as=webp&width=300 300w,
+                            ../images/ingredientes-pan-de-queso.jpg?as=webp&width=360 360w,
+                            ../images/ingredientes-pan-de-queso.jpg?as=webp&width=720 720w" type="image/webp"
+                            sizes="(max-width: 480px) min(90vw, 360px),(max-width: 768px) calc(45vw - 7.5px),(max-width: 1000px) calc(30vw - 10px), 290px">
+                        <img src="../images/ingredientes-pan-de-queso.jpg?as=webp&width=720"
+                            alt="Ingredientes para preparar pan de queso: almidón de yuca, huevos y leche" loading="lazy">
+                    </picture>
 
-                    <img src="../images/preparo-pan-de-queso.jpg" alt="Manos apretando la masa del pan de queso"
-                        loading="lazy">
+                    <picture>
+                        <source srcset="../images/preparo-pan-de-queso.jpg?as=webp&width=300 300w,
+                            ../images/preparo-pan-de-queso.jpg?as=webp&width=360 360w,
+                            ../images/preparo-pan-de-queso.jpg?as=webp&width=720 720w" type="image/webp"
+                            sizes="(max-width: 480px) min(90vw, 360px),(max-width: 768px) calc(45vw - 7.5px),(max-width: 1000px) calc(30vw - 10px), 290px">
+                        <img src="../images/preparo-pan-de-queso.jpg?as=webp&width=720"
+                            alt="Manos apretando la masa del pan de queso" loading="lazy">
+                    </picture>
 
-                    <img src="../images/plato-pan-de-queso.jpg"
-                        alt="Una taza de café acompañada de pan de queso" loading="lazy">
+                    <picture>
+                        <source srcset="../images/plato-pan-de-queso.jpg?as=webp&width=300 300w,
+                            ../images/plato-pan-de-queso.jpg?as=webp&width=360 360w,
+                            ../images/plato-pan-de-queso.jpg?as=webp&width=720 720w" type="image/webp"
+                            sizes="(max-width: 480px) min(90vw, 360px),(max-width: 768px) calc(45vw - 7.5px),(max-width: 1000px) calc(30vw - 10px), 290px">
+                        <img src="../images/plato-pan-de-queso.jpg?as=webp&width=720"
+                            alt="Una taza de café acompañada de pan de queso" loading="lazy">
+                    </picture>
                 </div>
             </section>
 

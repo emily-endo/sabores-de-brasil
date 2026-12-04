@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recetas tradicionales | Sabores de Brasil</title>
+    <title>Recetas brasileñas | Sabores de Brasil</title>
     <link rel="stylesheet" href="../scss/style.scss">
 </head>
 
@@ -16,7 +16,8 @@
     <header class="site-header">
         <div class="container">
             <a class="logo" href="/">
-                <img src="../images/logotipo.jpg" alt="Sabores de Brasil" width="80" height="80">
+                <img src="../images/logotipo.jpg" srcset="../images/logotipo.jpg?width=80 1x,
+          ../images/logotipo.jpg?width=160 2x" alt="Sabores de Brasil" width="80" height="80">
             </a>
 
             <nav aria-label="Navegación principal">
@@ -51,10 +52,17 @@
             <div class="recetas-grid">
 
                 <article class="receta-card">
-                    <img src="../images/feijoada.jpg" alt="Feijoada brasileña acompañada de arroz, col salteada y rodajas de naranja" width="1200" height="800"
-                        loading="lazy" data-aos="fade-up">
+                    <picture>
+                        <source srcset="../images/feijoada.jpg?as=webp&width=480 480w,
+                            ../images/feijoada.jpg?as=webp&width=680 680w,
+                            ../images/feijoada.jpg?as=webp&width=1360 1360w" type="image/webp"
+                            sizes="(max-width: 755px) 90vw, 680px">
+                        <img src="../images/feijoada.jpg?width=680"
+                            alt="Feijoada brasileña acompañada de arroz, col salteada y rodajas de naranja" width="1200" height="800"
+                            loading="lazy" data-aos="fade-up">
+                    </picture>
 
-                    <h3>Feijoada brasileña</h3>
+                    <h3><span lang="pt-BR">Feijoada</span> brasileña</h3>
 
                     <p>
                         Un plato tradicional elaborado con
@@ -62,12 +70,19 @@
                         de carne.
                     </p>
 
-                    <a href="/det1/" class="btn">Descubrir la feijoada</a>
+                    <a href="/det1/" class="btn">Descubrir la <span lang="pt-BR">feijoada</span></a>
                 </article>
 
                 <article class="receta-card">
-                    <img src="../images/moqueca.jpg" alt="Moqueca bahiana en olla de cobre" width="1200" height="800"
-                        loading="lazy" data-aos="fade-up">
+                    <picture>
+                        <source srcset="../images/moqueca.jpg?as=webp&width=480 480w,
+                            ../images/moqueca.jpg?as=webp&width=680 680w,
+                            ../images/moqueca.jpg?as=webp&width=1360 1360w" type="image/webp"
+                            sizes="(max-width: 755px) 90vw, 680px">
+                        <img src="../images/moqueca.jpg?width=680"
+                            alt="Moqueca bahiana en olla de cobre" width="1200" height="800"
+                            loading="lazy" data-aos="fade-up">
+                    </picture>
 
                     <h3>Moqueca bahiana</h3>
 
@@ -81,7 +96,15 @@
                 </article>
 
                 <article class="receta-card">
-                    <img src="../images/pao-de-queijo.jpg" alt="Panecillos brasileños de queso" width="1200" height="800" loading="lazy" data-aos="fade-up">
+                    <picture>
+                        <source srcset="../images/pao-de-queijo.jpg?as=webp&width=480 480w,
+                            ../images/pao-de-queijo.jpg?as=webp&width=680 680w,
+                            ../images/pao-de-queijo.jpg?as=webp&width=1360 1360w" type="image/webp"
+                            sizes="(max-width: 755px) 90vw, 680px">
+                        <img src="../images/pao-de-queijo.jpg?width=680"
+                            alt="Panecillos brasileños de queso" width="1200" height="800"
+                            loading="lazy" data-aos="fade-up">
+                    </picture>
 
                     <h3>Pan de queso</h3>
 
